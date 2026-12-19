@@ -1,0 +1,17 @@
+# PINGLESS
+
+> PINGLESS is a gaming utility app that lowers ping in mobile games by connecting players to near regional servers and blocking far servers. Real ping is measured from the player's phone.
+
+## About
+- Install the app, pick your game, choose the nearest server: no more lag.
+- Regions: Europe, Asia, Middle East, America.
+- Free plan: earn points in the app (tasks, ads, referrals) and connect for one point per minute.
+- Unlimited plans (one-time, no auto-renewal): $1 for 30 days, $5 for 180 days, $8 for 365 days.
+- Community with posts, a player market and team activities.
+- No root required. Android app; Windows, macOS and Linux coming soon.
+
+## Links
+- Website: https://pingless.abrdns.com/
+- Telegram channel: https://t.me/pinglessx
+- Discord: https://discord.gg/QZHwmmVeZ
+- Contact: info@pingless.abrdns.com
