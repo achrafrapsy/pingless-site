@@ -1,2 +1,0 @@
-# pingless-site
-PINGLESS website
