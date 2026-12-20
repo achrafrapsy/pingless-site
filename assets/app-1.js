@@ -9,7 +9,7 @@ function initLogo3d(box,cameraDistance){
   try{
     renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
   }catch(e){return;}
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,window.innerWidth<820?1.5:2));
   renderer.setClearColor(0x000000,0);
   renderer.toneMapping=THREE.NoToneMapping;
   if(THREE.SRGBColorSpace!==undefined)renderer.outputColorSpace=THREE.SRGBColorSpace;
@@ -130,7 +130,7 @@ function initLogo3d(box,cameraDistance){
   var firstFrame=true;
   function frame(now){
     requestAnimationFrame(frame);
-    if(!box.offsetParent)return; /* this pin's page is hidden */
+    if(!box.offsetParent||document.hidden)return;var r=box.getBoundingClientRect();if(r.bottom<0||r.top>window.innerHeight)return; /* offscreen: skip render */
     size(); /* first sizing when a hidden page is shown */
     var t=(now-start)/1000;
     if(reduced){
@@ -161,7 +161,7 @@ function initDollar3d(box){
   try{
     renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
   }catch(e){return;}
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,window.innerWidth<820?1.5:2));
   renderer.setClearColor(0x000000,0);
   renderer.toneMapping=THREE.NoToneMapping;
   if(THREE.SRGBColorSpace!==undefined)renderer.outputColorSpace=THREE.SRGBColorSpace;
@@ -261,7 +261,7 @@ function initDollar3d(box){
   var firstFrame=true;
   function frame(now){
     requestAnimationFrame(frame);
-    if(!box.offsetParent)return; /* the pricing page is hidden */
+    if(!box.offsetParent||document.hidden)return;var r=box.getBoundingClientRect();if(r.bottom<0||r.top>window.innerHeight)return;
     size();
     var t=(now-start)/1000;
     if(reduced){
