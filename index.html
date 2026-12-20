@@ -30,6 +30,8 @@
 <link rel="icon" href="assets/a-25f20cb861.png">
 <link rel="stylesheet" href="assets/site.css">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="5eab8b1c-d548-410f-83ae-5e4313cd73d1" data-performance="true" data-errors="true"></script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 </head>
 <body>
 <div class="page active" id="page-home" role="main">
@@ -53,9 +55,9 @@
     <p class="lede" data-i="lede"><span class="line">Install the app. Choose your favorite game.</span><span class="line">Connect to the nearest server. No more lag.</span></p>
     <div class="cta">
       <a class="btn" href="#download" data-umami-event="download-click" data-i="cta_download">Download</a>
-      <a class="btn" href="#pricing" data-i="cta_pricing">See pricing</a>
-      <a class="btn tg" href="https://t.me/pinglessx"><img src="assets/a-1629d75996.webp" alt=""><span data-i="cta_telegram">Telegram</span></a>
-      <a class="btn dc" href="https://discord.gg/QZHwmmVeZ"><img src="assets/a-f88488064e.webp" alt=""><span data-i="cta_discord">Discord</span></a>
+      <a class="btn" href="#pricing" data-umami-event="pricing-click" data-i="cta_pricing">See pricing</a>
+      <a class="btn tg" href="https://t.me/pinglessx" data-umami-event="telegram-click"><img src="assets/a-1629d75996.webp" alt=""><span data-i="cta_telegram">Telegram</span></a>
+      <a class="btn dc" href="https://discord.gg/QZHwmmVeZ" data-umami-event="discord-click"><img src="assets/a-f88488064e.webp" alt=""><span data-i="cta_discord">Discord</span></a>
     </div>
   </div>
   <div class="logo3d" id="logo3d" role="img" aria-label="PINGLESS 3D pin logo">
@@ -126,25 +128,25 @@
       <div class="hownum">01</div>
       <div><h3 data-i="how1h">Choose your game</h3>
       <p data-i="how1p">Open PINGLESS and pick your game. You only see the regions actually available for it.</p></div>
-      <img loading="lazy" class="howshot" src="assets/a-7e4c6ed09c.png" alt="PINGLESS app: the games list" loading="lazy">
+      <img class="howshot" src="assets/a-7e4c6ed09c.webp" width="780" height="1688" alt="PINGLESS app: the games list" loading="lazy">
     </div>
     <div class="howstep">
       <div class="hownum">02</div>
       <div><h3 data-i="how2h">Check the real ping</h3>
       <p data-i="how2p">Your phone measures every region before you connect. Pick the one you want — the number you see is measured on your device.</p></div>
-      <img loading="lazy" class="howshot" src="assets/a-1a55be3b1b.png" alt="PINGLESS app: regions with their measured ping" loading="lazy">
+      <img class="howshot" src="assets/a-1a55be3b1b.webp" width="780" height="1688" alt="PINGLESS app: regions with their measured ping" loading="lazy">
     </div>
     <div class="howstep">
       <div class="hownum">03</div>
       <div><h3 data-i="how3h">Connect and play</h3>
       <p data-i="how3p">Tap connect. The tunnel carries your game only, and servers outside your chosen region stay blocked.</p></div>
-      <img loading="lazy" class="howshot" src="assets/a-fdf6a73ea7.png" alt="PINGLESS app: the connect button on the home screen" loading="lazy">
+      <img class="howshot" src="assets/a-fdf6a73ea7.webp" width="780" height="1688" alt="PINGLESS app: the connect button on the home screen" loading="lazy">
     </div>
     <div class="howstep">
       <div class="hownum">04</div>
       <div><h3 data-i="how4h">Tired of playing?</h3>
       <p data-i="how4p">Browse the community — posts, the player market and team activities for your game.</p></div>
-      <img loading="lazy" class="howshot" src="assets/a-498b088169.png" alt="PINGLESS app: the community posts screen" loading="lazy">
+      <img class="howshot" src="assets/a-498b088169.webp" width="780" height="1688" alt="PINGLESS app: the community posts screen" loading="lazy">
     </div>
   </div>
 </section>
@@ -289,7 +291,7 @@
       <div class="lgbody" data-i="tm4b"><ul>
 <li>You are responsible for everything you post. Abusive, illegal or misleading content is prohibited, as are links in your bio and contact links that are not your own profile pages.</li>
 <li>The market and activities only display contact details. Any deal, payment or exchange between users happens outside PINGLESS, at their own risk. PINGLESS does not guarantee or intervene in any deal.</li>
-<li>Selling or trading stolen accounts, credentials, or anything that violates a game's own terms is prohibited.</li>
+<li>Selling or trading any game accounts or in-game currency, stolen accounts, credentials, or anything that violates a game's own terms is prohibited in the market and across the Service.</li>
 <li>Market posts are deleted automatically after 7 days and activity posts after 15 days.</li>
 <li>We may remove violating content and ban its author. You can report and block users in the app.</li>
 </ul></div>
@@ -361,7 +363,7 @@
 <li><b>Account data:</b> your chosen ID/username, a securely hashed password, and optional profile details (display name, picture, bio).</li>
 <li><b>Optional links:</b> if you link Telegram or Discord, we store that account's ID so linking, recovery and the verification badge work.</li>
 <li><b>App activity:</b> points balance and history, connection minutes, referrals, posts and market listings you publish, and support reports you send.</li>
-<li><b>Payments:</b> plan purchases are processed by our payment providers (such as Whop, Paddle or Telegram). We receive confirmation and your account reference; we never see or store your card details.</li>
+<li><b>Payments:</b> plan purchases are processed by our payment providers (such as Whop or Telegram). We receive confirmation and your account reference; we never see or store your card details.</li>
 </ul></div>
     </div>
     <div class="lgrow">
