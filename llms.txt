@@ -11,7 +11,11 @@
 - No root required. Android app; Windows, macOS and Linux coming soon.
 
 ## Links
-- Website: https://pingless.abrdns.com/
-- Telegram channel: https://t.me/pinglessx
-- Discord: https://discord.gg/QZHwmmVeZ
+- [Website](https://pingless.abrdns.com/): PINGLESS home page with features, pricing and download.
+- [Pricing](https://pingless.abrdns.com/pricing.html): Unlimited plan prices and durations.
+- [Terms](https://pingless.abrdns.com/terms.html): Terms of service.
+- [Privacy](https://pingless.abrdns.com/privacy.html): Privacy policy.
+- [Refunds](https://pingless.abrdns.com/refunds.html): Refund policy.
+- [Telegram channel](https://t.me/pinglessx): Announcements and updates.
+- [Discord](https://discord.gg/QZHwmmVeZ): Community server.
 - Contact: info@pingless.abrdns.com
