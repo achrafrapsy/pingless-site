@@ -1,0 +1,641 @@
+
+html,body{background:#000!important;color:#fff}
+@font-face{font-family:"PinglessWordmark";src:url("a-b722097f5d.ttf") format("truetype");font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#05080C;--green:#22FF1E;--muted:#9fb3c8;--card:#0b1220;--border:rgba(255,255,255,.12)}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wordmark{font-family:"PinglessWordmark",system-ui,sans-serif;letter-spacing:.02em}
+.wordmark .g{color:var(--green)}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:28px;padding:16px 5vw;background:rgba(5,8,12,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+nav .brand{display:flex;align-items:center;gap:10px;font-size:20px}
+nav .brand img{width:34px;height:34px;border-radius:9px}
+nav .links{margin-inline-start:auto;display:flex;gap:24px;align-items:center;font-size:15px;color:var(--muted)}
+nav .links a:hover{color:#fff}
+.langbtn{background:none;border:1px solid var(--border);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit;font-size:14px}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:130px 5vw 70px;position:relative}
+#wave{position:absolute;inset:auto 0 0 0;width:100%;height:46%;opacity:.55;pointer-events:none}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:999px;padding:7px 16px;font-size:14px;color:var(--muted);width:fit-content}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:clamp(56px,13vw,168px);line-height:.95;margin:26px 0 10px}
+h1 .g{color:var(--green);text-shadow:0 0 42px rgba(34,255,30,.45)}
+/* Hero description: exactly two lines on any screen, neither line wraps
+   or splits a word. The script sizes the type to the rendered width of
+   the PINGLESS name, so the text runs edge to edge exactly like the name
+   on every screen and in both languages; this size is the fallback. */
+.hero-copy{container-type:inline-size}
+.lede{font-size:clamp(14px,4.45vw,26px);font-size:clamp(12px,4.95cqi,26px);color:var(--muted);line-height:1.55;hyphens:none}
+.lede .line{display:block;white-space:nowrap;width:max-content}
+.cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;position:relative;z-index:2}
+.btn{background:var(--green);color:#04140a;font-weight:800;padding:16px 34px;border-radius:999px;font-size:17px;box-shadow:0 0 34px rgba(34,255,30,.6)}
+.btn.ghost{background:none;color:#fff;border:1px solid var(--border);box-shadow:none}
+.stats{display:flex;gap:56px;margin-top:64px;flex-wrap:wrap;position:relative;z-index:2}
+.stat b{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:40px;display:block}
+.stat b .g{color:var(--green)}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:90px 5vw;max-width:1240px;margin:auto}
+h2{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:clamp(34px,5.5vw,58px);margin-bottom:14px}
+.sub{color:var(--muted);font-size:18px;max-width:620px;line-height:1.6;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:28px}
+.card h3{font-size:20px;margin:16px 0 8px}
+.card p{color:var(--muted);line-height:1.6}
+.ico{width:46px;height:46px;border-radius:14px;background:rgba(34,255,30,.12);display:grid;place-items:center}
+.ico svg{width:24px;height:24px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:stretch}
+.plan{background:var(--card);border:1px solid var(--border);border-radius:26px;padding:34px;position:relative}
+.plan.hot{border-color:var(--green);box-shadow:0 0 44px rgba(34,255,30,.16)}
+.plan .tag{position:absolute;top:-14px;inset-inline-start:28px;background:var(--green);color:#04140a;font-weight:800;font-size:13px;padding:5px 14px;border-radius:999px}
+.plan .dur{color:var(--muted);font-size:16px}
+.plan .price{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:64px;margin:10px 0}
+.plan ul{list-style:none;color:var(--muted);line-height:2}
+.plan ul li::before{content:"✓ ";color:var(--green);font-weight:800}
+.note{color:var(--muted);margin-top:22px;line-height:1.7}
+.faq details{border-bottom:1px solid var(--border);padding:22px 4px}
+.faq summary{cursor:pointer;font-size:18px;font-weight:700}
+.faq p{color:var(--muted);line-height:1.7;margin-top:10px}
+footer{border-top:1px solid var(--border);padding:56px 5vw;display:flex;gap:40px;flex-wrap:wrap;justify-content:space-between;color:var(--muted)}
+footer .col{display:flex;flex-direction:column;gap:10px;font-size:15px}
+footer b{color:#fff;margin-bottom:4px}
+.legal{max-width:820px;margin:auto;padding:140px 5vw 90px;line-height:1.8;color:#d7e2ee}
+.legal h1{font-size:clamp(36px,6vw,56px);margin-bottom:8px}
+.legal h2{font-size:24px;margin:36px 0 8px;font-family:system-ui,sans-serif}
+.legal p,.legal li{color:var(--muted)}
+.legal ul{padding-inline-start:22px}
+.legal .upd{color:var(--muted);margin-bottom:30px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.badge i{animation:none}}
+@media(max-width:640px){nav .links a:not(.keep){display:none}.stats{gap:32px}}
+
+.herotitle{display:flex;align-items:center;gap:.18em}
+.heroicon{width:.82em;height:.82em;border-radius:.2em;flex:none}
+
+body{background:#000}
+
+nav,header,section,footer{position:relative;z-index:1}
+nav{position:fixed;z-index:50}
+
+/* Preview shell: the site's five pages in one file, one shown at a time. */
+.page{display:none}
+.page.active{display:block}
+body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,summary{min-height:36px}
+nav .brand{min-height:36px}
+nav .links a{display:inline-flex;align-items:center;min-height:32px}
+footer .col{gap:4px}
+footer a{display:flex;align-items:center;min-height:32px}
+
+h1 .g{text-shadow:none}
+.btn{box-shadow:none}
+.btn.tg{background:#229ED9;color:#fff;display:inline-flex;align-items:center;gap:10px}
+.btn.dc{background:#5865F2;color:#fff;display:inline-flex;align-items:center;gap:10px}
+.btn.tg img,.btn.dc img{width:22px;height:22px}
+.cta{flex-wrap:wrap}
+.btn.soon{opacity:.75;cursor:default}
+
+.cta{display:grid;grid-template-columns:1fr 1fr;max-width:560px}
+.cta .btn{text-align:center;justify-content:center}
+@media(max-width:560px){.cta{grid-template-columns:1fr 1fr;gap:12px}.cta .btn{padding:15px 8px;font-size:15px;white-space:nowrap}.btn.tg img,.btn.dc img{width:19px;height:19px}}
+
+/* Animated 3D pin — website hero only */
+.hero{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(300px,.82fr);justify-content:flex-start;align-content:start;align-items:start;column-gap:3vw;padding-top:84px;min-height:auto;padding-bottom:28px}
+#features{padding-top:38px}
+#wave{height:130px;opacity:.4}
+.hero-copy{position:relative;z-index:2;min-width:0}
+.hero h1{font-size:clamp(62px,8.6vw,130px)}
+.logo3d{position:relative;z-index:2;height:min(480px,60svh);min-height:340px}
+.logo3d canvas{display:block;width:100%;height:100%}
+.logo3d .logo-fallback{position:absolute;inset:50% auto auto 50%;height:88%;transform:translate(-50%,-50%)}
+.logo3d.ready .logo-fallback{display:none}
+@media(max-width:820px){
+  /* Whole block raised up to cover the empty space at the top */
+  .hero{grid-template-columns:1fr;padding-top:24px;padding-bottom:24px;row-gap:4px;align-content:start}
+  .logo3d{order:-1;height:205px;min-height:205px}
+  /* 18.2vw: PINGLESS spans the full content width, ending at the right edge */
+  .hero h1{font-size:18.2vw;margin:6px 0 14px;white-space:nowrap}
+}
+
+/* 3D buttons: lit top face, solid bottom edge, and a real press on tap.
+   Brand colors stay: green, Telegram blue, Discord blurple. */
+.cta .btn{
+  --edge:#0a7d08;
+  background:linear-gradient(180deg,#5cff52 0%,#22ff1e 45%,#13d80f 100%);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.65),inset 0 -3px 6px rgba(0,0,0,.18),0 6px 0 var(--edge),0 12px 20px rgba(0,0,0,.45);
+  transition:transform .12s,box-shadow .12s;
+}
+.cta .btn.tg{--edge:#0f5f86;background:linear-gradient(180deg,#37b6ec 0%,#229ed9 45%,#1783ba 100%)}
+.cta .btn.dc{--edge:#2f378f;background:linear-gradient(180deg,#6d79ff 0%,#5865f2 45%,#4550c9 100%)}
+.cta .btn:active{
+  transform:translateY(4px);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -2px 5px rgba(0,0,0,.2),0 2px 0 var(--edge),0 6px 12px rgba(0,0,0,.45);
+}
+.langbtn{
+  background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 0 rgba(255,255,255,.18),0 6px 12px rgba(0,0,0,.4);
+  transition:transform .12s,box-shadow .12s;
+}
+.langbtn:active{transform:translateY(2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 0 rgba(255,255,255,.18),0 3px 8px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){.cta .btn,.langbtn{transition:none}}
+
+/* Side menu: a 3D button opens the drawer; every drawer button has the
+   same lit top face, solid bottom edge, and real press on tap. */
+.menubtn{position:fixed;top:16px;right:18px;z-index:80;width:54px;height:54px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(180deg,#202a35 0%,#121a23 48%,#0b1016 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.22),inset 0 -3px 6px rgba(0,0,0,.35),0 6px 0 #030507,0 12px 22px rgba(0,0,0,.5);display:grid;place-content:center;gap:6px;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.menubtn span{display:block;width:24px;height:3px;border-radius:3px;background:var(--green);box-shadow:0 1px 0 rgba(0,0,0,.45)}
+.menubtn:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.18),inset 0 -2px 5px rgba(0,0,0,.35),0 2px 0 #030507,0 6px 12px rgba(0,0,0,.5)}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:70;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(78vw,320px);z-index:75;background:#070b10;border-left:1px solid var(--border);padding:96px 22px 22px;padding-bottom:max(22px,env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));display:none;flex-direction:column;gap:14px;overflow-y:auto;transform:translateX(105%);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.drawer.shown{display:flex}
+.drawer.open{transform:translateX(0)!important}
+.dbtn{display:flex;align-items:center;justify-content:center;min-height:54px;text-align:center;padding:15px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(180deg,#202a35 0%,#121a23 48%,#0b1016 100%);color:#fff;font:inherit;font-weight:700;font-size:16px;box-shadow:inset 0 2px 0 rgba(255,255,255,.22),inset 0 -3px 6px rgba(0,0,0,.35),0 6px 0 #030507,0 12px 22px rgba(0,0,0,.45);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.dbtn:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.18),inset 0 -2px 5px rgba(0,0,0,.35),0 2px 0 #030507,0 6px 12px rgba(0,0,0,.45)}
+/* The chosen page's drawer button: green text inside a thin green frame. */
+.dbtn{transition:transform .12s,box-shadow .12s,color .2s,border-color .2s}
+.dbtn.current{color:var(--green);border-color:rgba(34,255,30,.75)}
+.menubtn:focus-visible,.dbtn:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.menubtn,.dbtn,.scrim,.drawer{transition:none}}
+
+/* Animated wave lines: on desktop their place is set in the desktop
+   block below, in the space between the hero and the features heading.
+   On phones, the lines sit well under the buttons: the buttons end
+   24px above the hero bottom, and the wave center (55% of the 130px
+   canvas, 58.5px above the canvas bottom) lands about 42px below the
+   buttons, so even the top of its swing stays clear of them. Extra
+   space above the features heading keeps the swing clear below too. */
+#wave{position:absolute;inset:auto 0 0 0;width:100%;height:130px;opacity:.4;z-index:0}
+@media(max-width:820px){
+  #wave{top:auto;bottom:-76px}
+  #features{padding-top:68px}
+  /* Side menu button a little smaller on phones only */
+  .menubtn{width:48px;height:48px;border-radius:14px;gap:5px}
+  .menubtn span{width:22px}
+}
+
+/* Desktop hero proportions, from the user's red lines: the copy column
+   ends at the vertical line (about 58.5% of the screen) and the name is
+   sized in container units to span that whole column, so the name and
+   the two-line text under it (fitted to the name by the script) fill the
+   empty space in front of them at every desktop width. The pin is
+   smaller: its point stays above the horizontal line under the buttons
+   instead of hanging below it. Very wide screens cap the hero content
+   at 1360px so the type stops growing with the monitor. Phones
+   (820px and under) are untouched. */
+@media(min-width:821px){
+  /* A little more space where the user drew the red line, between the
+     hero and the features heading: hero bottom padding 28px -> 64px,
+     so that gap grows by 36px and the wavy lines sit in it. */
+  .hero{grid-template-columns:minmax(0,1.22fr) minmax(260px,.78fr);column-gap:2.5vw;padding-inline:max(5vw,calc((100vw - 1360px)/2));padding-bottom:64px}
+  /* The wavy lines there, no longer behind the buttons: their center
+     (55% of the 130px canvas) lands midway in that space, about 52px
+     below the hero content and 50px above the features heading, with
+     the wave's swing clearing both. */
+  #wave{bottom:-46px}
+  /* 20.2cqi: PINGLESS spans 99.6% of the copy column */
+  .hero h1{font-size:clamp(84px,10.8vw,162px);font-size:20.2cqi;white-space:nowrap}
+  .lede{font-size:4.89cqi}
+  /* The rotating pin a little lower */
+  .logo3d{height:min(450px,40vw,60svh);min-height:300px;transform:translateY(20px)}
+  /* Flat fallback matches the 3D pin's place in the canvas (point at 87%) */
+  .logo3d .logo-fallback{height:80%;top:47%}
+}
+
+/* Language globe at the top, mirroring the side-menu button; the menu
+   itself no longer carries a language button. */
+.langbtn{position:fixed;top:16px;left:18px;z-index:80;width:54px;height:54px;padding:0;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(180deg,#202a35 0%,#121a23 48%,#0b1016 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.22),inset 0 -3px 6px rgba(0,0,0,.35),0 6px 0 #030507,0 12px 22px rgba(0,0,0,.5);display:grid;place-content:center;cursor:pointer;color:var(--green);transition:transform .12s,box-shadow .12s}
+.langbtn svg{width:26px;height:26px}
+.langbtn:active{transform:translateY(4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.18),inset 0 -2px 5px rgba(0,0,0,.35),0 2px 0 #030507,0 6px 12px rgba(0,0,0,.5)}
+.langbtn:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+#page-download nav{padding-inline-start:86px}
+.dlgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px}
+.dlcard{border:1px solid var(--border);border-radius:22px;padding:28px;background:linear-gradient(180deg,#0d141d,#070b11);text-align:center}
+.dlcard svg{width:52px;height:52px;color:var(--green)}
+.dlcard h3{margin:14px 0 6px;font-size:22px}
+.dlcard p{color:var(--muted);margin:0 0 18px;font-size:15px}
+.dlcard .soon{display:inline-block;padding:12px 26px;border-radius:999px;border:1px solid var(--border);color:var(--muted);font-weight:700}
+@media(max-width:820px){.langbtn{width:48px;height:48px;border-radius:14px}.langbtn svg{width:24px;height:24px}#page-download nav{padding-inline-start:78px}}
+@media(prefers-reduced-motion:reduce){.langbtn{transition:none}}
+
+/* Download page, redesigned after award-level download pages: the
+   headline is the hero, the pin sits beside it, and the platforms are
+   one full-width editorial list — big names on hairlines instead of
+   identical cards. Same content, same "Coming soon" state. */
+.dlwrap{padding-top:118px}
+.dlhead{position:relative;padding-inline-end:190px}
+.dlhead h2{font-size:clamp(54px,10.5vw,138px);line-height:.94;margin:0 0 22px}
+.dlhead .sub{margin-bottom:0;font-size:19px}
+.dlpin{position:absolute;inset-inline-end:0;bottom:-6px;height:236px;filter:drop-shadow(0 24px 34px rgba(0,0,0,.55));animation:dlfloat 5s ease-in-out infinite}
+@keyframes dlfloat{50%{transform:translateY(-12px) rotate(2deg)}}
+.dlgrid{display:block;margin-top:64px;border-top:1px solid rgba(255,255,255,.16)}
+.dlcard{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:26px;text-align:start;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.16);border-radius:0;padding:36px 14px;position:relative;isolation:isolate}
+.dlcard::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%);opacity:0;transition:opacity .3s;z-index:-1}
+[dir=rtl] .dlcard::before{background:linear-gradient(-90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%)}
+.dlcard:hover::before{opacity:1}
+.dlcard svg{width:58px;height:58px;justify-self:center;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.dlcard:hover svg{transform:translateY(-4px) scale(1.08)}
+.dlcard h3{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:clamp(36px,5.6vw,66px);line-height:1;margin:0 0 8px;letter-spacing:.01em}
+.dlcard p{margin:0;font-size:16px}
+.dlcard .soon{border:1.5px solid var(--green);color:var(--green);padding:13px 28px;white-space:nowrap;background:rgba(34,255,30,.06)}
+.dlwrap .note{margin-top:34px;font-size:16px}
+@media(max-width:820px){
+  .dlwrap{padding-top:104px}
+  .dlhead{padding-inline-end:0}
+  .dlhead h2{font-size:12.2vw;padding-inline-end:66px}
+  .dlpin{height:104px;bottom:auto;top:2px}
+  .dlgrid{margin-top:44px}
+  .dlcard{grid-template-columns:58px minmax(0,1fr);gap:8px 18px;padding:28px 4px}
+  .dlcard svg{width:42px;height:42px;grid-row:1/3}
+  .dlcard h3{font-size:38px}
+  .dlcard .soon{grid-column:2;justify-self:start;margin-top:12px;padding:10px 22px}
+}
+@media(prefers-reduced-motion:reduce){.dlpin{animation:none}.dlcard svg,.dlcard::before{transition:none}}
+
+/* Pricing page in the same language as Download: the headline is the
+   hero, the pin floats beside it, and the plans are one full-width
+   editorial list — big green prices and durations on hairlines instead
+   of cards. Same plans, same prices, the 180-day plan still the
+   highlighted one. */
+.prwrap .dlhead h2{font-size:clamp(50px,8.8vw,118px)}
+.prlist{margin-top:64px;border-top:1px solid rgba(255,255,255,.16)}
+.prrow{display:grid;grid-template-columns:200px minmax(0,1fr);grid-template-areas:"price title" "price feats";column-gap:36px;row-gap:16px;align-items:center;border-bottom:1px solid rgba(255,255,255,.16);padding:40px 14px;position:relative;isolation:isolate}
+.prrow::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%);opacity:0;transition:opacity .3s;z-index:-1}
+[dir=rtl] .prrow::before{background:linear-gradient(-90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%)}
+.prrow:hover::before{opacity:1}
+.prprice{grid-area:price;font-family:"PinglessWordmark",system-ui,sans-serif;font-size:88px;line-height:1;color:var(--green);justify-self:center;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.prrow:hover .prprice{transform:translateY(-4px) scale(1.05)}
+.prtitle{grid-area:title;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.prtitle h3{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:clamp(36px,5.6vw,66px);line-height:1;letter-spacing:.01em}
+.prtag{border:1.5px solid var(--green);color:var(--green);padding:9px 20px;border-radius:999px;font-weight:700;white-space:nowrap;background:rgba(34,255,30,.06)}
+.prrow.hot .prtag{background:var(--green);color:#04140a}
+.prrow ul{grid-area:feats;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px;color:var(--muted);font-size:16px;line-height:1.5}
+.prrow ul li::before{content:"✓ ";color:var(--green);font-weight:800}
+@media(max-width:820px){
+  .prwrap .dlhead h2{font-size:12.2vw}
+  .prlist{margin-top:44px}
+  .prrow{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"price title" "feats feats";column-gap:20px;row-gap:18px;padding:30px 4px}
+  .prprice{font-size:52px;justify-self:start}
+  .prtitle{gap:12px}
+  .prtitle h3{font-size:36px}
+  .prtag{padding:7px 14px;font-size:14px}
+  .prrow ul{gap:10px 18px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.prprice,.prrow::before{transition:none}}
+
+/* Legal pages in the same language as Download and Pricing: the
+   headline is the hero, the pin floats beside it, and each section is
+   a full-width editorial row on hairlines — big heading on one side,
+   the unchanged legal text on the other. */
+.lglist{margin-top:64px;border-top:1px solid rgba(255,255,255,.16)}
+.lgrow{display:grid;grid-template-columns:minmax(200px,320px) minmax(0,1fr);gap:40px;border-bottom:1px solid rgba(255,255,255,.16);padding:40px 14px;position:relative;isolation:isolate}
+.lgrow::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%);opacity:0;transition:opacity .3s;z-index:-1}
+[dir=rtl] .lgrow::before{background:linear-gradient(-90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%)}
+.lgrow:hover::before{opacity:1}
+.lgrow h2{font-size:clamp(28px,3vw,40px);line-height:1.1;margin:0}
+.lgbody{color:var(--muted);font-size:17px;line-height:1.75;max-width:720px}
+.lgbody b{color:#fff}
+.lgbody ul{list-style:none;display:grid;gap:12px}
+.lgbody li{position:relative;padding-inline-start:24px}
+.lgbody li::before{content:"";position:absolute;inset-inline-start:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--green)}
+@media(max-width:820px){
+  .lglist{margin-top:44px}
+  .lgrow{grid-template-columns:1fr;gap:16px;padding:30px 4px}
+  .lgrow h2{font-size:30px}
+  .lgbody{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.lgrow::before{transition:none}}
+/* Legal pages carry no logo, so the headline needs no room beside it. */
+.lgwrap .dlhead{padding-inline-end:0}
+@media(max-width:820px){.lgwrap .dlhead h2{padding-inline-end:0}}
+
+/* Download button, redesigned in the site's own 3D language — the
+   same lit top face and solid bottom edge as the home hero and the
+   side menu, instead of a flat green outline. "Coming soon" stays a
+   dark, unlit button with a pulsing green dot, so it never reads as a
+   live download. */
+.dlcard .soon{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  border:1px solid rgba(255,255,255,.16);border-radius:999px;
+  background:linear-gradient(180deg,#232e3a 0%,#141d27 48%,#0b1016 100%);
+  color:var(--green);font-weight:800;white-space:nowrap;cursor:default;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.24),inset 0 -3px 6px rgba(0,0,0,.38),0 6px 0 #030507,0 14px 22px rgba(0,0,0,.48);
+}
+.dlcard .soon{min-width:172px;min-height:54px;padding:14px 30px;font-size:16px}
+.dlcard .soon::before{content:"";width:8px;height:8px;border-radius:50%;flex:none;background:var(--green);box-shadow:0 0 10px rgba(34,255,30,.85);animation:pulse 1.6s infinite}
+/* Pricing saving: not a button — a flat side badge pinned flush to the
+   end edge of its plan row, rounded only on the side that faces in. */
+.prtag{
+  position:absolute;top:50px;inset-inline-end:0;z-index:1;
+  display:inline-flex;align-items:center;
+  border:0;background:linear-gradient(180deg,#ffe27a 0%,#f5c542 48%,#d99a16 100%);color:#2a1a00;
+  font-size:14px;font-weight:800;line-height:1;letter-spacing:.02em;
+  white-space:nowrap;cursor:default;box-shadow:inset 0 1px 0 rgba(255,255,255,.7);
+  padding:9px 16px 9px 18px;padding-inline:18px 16px;
+  border-radius:0;
+  border-start-start-radius:999px;border-end-start-radius:999px;
+}
+.prrow.hot .prtag{background:linear-gradient(180deg,#ffe27a 0%,#f5c542 48%,#d99a16 100%);color:#2a1a00}
+@media(max-width:820px){
+  .dlcard .soon{min-width:156px;min-height:50px;padding:12px 24px;margin-top:16px}
+  .prtag{top:36px;font-size:13px;padding:8px 13px 8px 15px;padding-inline:15px 13px}
+  /* Narrow phones: price and duration ease down just enough that the
+     side badge never touches the duration. */
+  .prrow{column-gap:16px}
+  .prprice{font-size:min(52px,13.5vw)}
+  .prtitle h3{font-size:min(36px,9vw)}
+}
+@media(prefers-reduced-motion:reduce){.dlcard .soon::before{animation:none}}
+
+/* Download and Pricing use the home page's animated 3D pin, in the
+   exact footprint the flat pin image had. */
+.dlpin3d{position:absolute;inset-inline-end:0;bottom:-6px;width:179px;height:236px;min-height:0;z-index:2;transform:none;pointer-events:none}
+.dlpin3d .logo-fallback{height:100%;top:50%}
+@media(max-width:820px){
+  .dlpin3d{width:79px;height:104px;min-height:0;bottom:auto;top:2px}
+}
+
+/* World map behind the home pin: real country boundaries as green
+   lines only — no fill, no labels — wider than the pin column so the
+   continents read around the rotating pin, with its edges blurred
+   away by a soft radial fade. The hero copy stays above the overlap. */
+.hero-copy{z-index:3}
+.hero{overflow-x:clip}
+.world-map{
+  position:absolute;left:50%;top:50%;width:142%;max-width:none;
+  aspect-ratio:1000/509;overflow:hidden;direction:ltr;
+  transform:translate(-50%,-50%);
+  z-index:0;pointer-events:none;opacity:.62;filter:blur(.5px);
+  -webkit-mask-image:radial-gradient(ellipse 68% 72% at 50% 50%,#000 52%,rgba(0,0,0,.45) 80%,transparent 98%);
+  mask-image:radial-gradient(ellipse 68% 72% at 50% 50%,#000 52%,rgba(0,0,0,.45) 80%,transparent 98%);
+}
+/* The map turns the way Earth does, west to east: two copies of the
+   full 360° map side by side drift rightward by exactly one copy,
+   then loop, so whatever leaves on the right re-enters on the left
+   with no seam or jump. The blurred radial fade above stays still,
+   so continents dissolve into it and emerge from it. */
+.world-map .map-track{
+  display:flex;width:200%;height:100%;
+  transform:translateX(-50%);
+  animation:earth-turn 40s linear infinite;
+  will-change:transform;
+}
+.world-map .map-track img{display:block;width:50%;height:100%;flex:none}
+@keyframes earth-turn{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.world-map .map-track{animation:none}}
+#logo3d canvas{position:relative;z-index:1}
+#logo3d .logo-fallback{z-index:1}
+.map-credit{font-size:11.5px;line-height:1.4;max-width:230px;opacity:.75}
+@media(max-width:820px){
+  /* The pin spans the phone width there, so the map only just
+     overhangs it and fills the band behind the pin. */
+  .world-map{width:116%;opacity:.58}
+}
+
+.logo3d canvas{position:relative;z-index:1}
+.logo3d .logo-fallback{z-index:1}
+
+/* How it works in the same language as Download and Pricing: the
+   headline is the hero, the pin sits beside it, and the three steps
+   are one full-width editorial list — big green numbers on hairlines. */
+.howsteps{margin-top:64px;border-top:1px solid rgba(255,255,255,.16)}
+.howstep{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:36px;align-items:center;border-bottom:1px solid rgba(255,255,255,.16);padding:40px 14px;position:relative;isolation:isolate}
+.howstep::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%);opacity:0;transition:opacity .3s;z-index:-1}
+[dir=rtl] .howstep::before{background:linear-gradient(-90deg,rgba(34,255,30,.13),rgba(34,255,30,.02) 70%)}
+.howstep:hover::before{opacity:1}
+.hownum{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:88px;line-height:1;color:var(--green);justify-self:center;direction:ltr}
+.howstep h3{font-family:"PinglessWordmark",system-ui,sans-serif;font-size:clamp(32px,4.6vw,54px);line-height:1.1;letter-spacing:.01em;margin-bottom:10px}
+.howstep p{color:var(--muted);font-size:17px;line-height:1.7;max-width:680px}
+@media(max-width:820px){
+  .howsteps{margin-top:44px}
+  .howstep{grid-template-columns:auto minmax(0,1fr);column-gap:20px;padding:30px 4px}
+  .hownum{font-size:48px;justify-self:start}
+  /* The Arabic headline is one line, so the line under it needs the
+     same room beside the pin that the headline already has. */
+  .howstep h3{font-size:28px}
+  .howstep p{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.howstep::before{transition:none}}
+
+/* Computer screens: Download, Pricing and How it works each fit one
+   screen whole — headline, pin, every row, the note and the footer —
+   with no scrolling. The page is exactly the window height, the list
+   takes whatever height is left and its rows share it evenly, and the
+   type is sized in window-height units so a short laptop window and a
+   tall monitor both come out full and balanced. Phones untouched. */
+@media(min-width:821px){
+  #page-download.active,#page-pricing.active,#page-how.active{display:flex;flex-direction:column;height:100dvh}
+  #page-download .dlwrap,#page-pricing .dlwrap,#page-how .dlwrap{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;padding-top:clamp(76px,9.5dvh,100px);padding-bottom:clamp(10px,1.8dvh,20px)}
+  #page-download .dlhead,#page-pricing .dlhead,#page-how .dlhead{padding-inline-end:170px;flex:none}
+  #page-download .dlhead h2,#page-how .dlhead h2{font-size:clamp(40px,7dvh,78px);margin-bottom:clamp(8px,1.4dvh,16px)}
+  #page-pricing .dlhead h2{font-size:clamp(38px,6.4dvh,70px);margin-bottom:clamp(8px,1.4dvh,16px)}
+  #page-download .dlhead .sub,#page-pricing .dlhead .sub,#page-how .dlhead .sub{font-size:clamp(14px,2dvh,18px);line-height:1.55;max-width:820px}
+  #page-download .dlpin3d,#page-pricing .dlpin3d,#page-how .dlpin3d{height:clamp(120px,19.5dvh,196px);width:clamp(91px,14.8dvh,149px);bottom:-2px}
+  #page-download .dlgrid,#page-pricing .prlist,#page-how .howsteps{flex:1;min-height:0;display:flex;flex-direction:column;margin-top:clamp(16px,3dvh,36px)}
+  #page-download .dlcard,#page-pricing .prrow,#page-how .howstep{flex:1;min-height:0;padding:clamp(8px,1.6dvh,18px) 14px}
+  #page-download .dlcard{grid-template-columns:88px minmax(0,1fr) auto}
+  #page-download .dlcard svg{width:clamp(38px,6.2dvh,56px);height:clamp(38px,6.2dvh,56px)}
+  #page-download .dlcard h3{font-size:clamp(32px,5.2dvh,56px);margin-bottom:5px}
+  #page-download .dlcard p{font-size:15px}
+  #page-download .dlcard .soon{min-height:clamp(46px,6.4dvh,56px)}
+  #page-pricing .prrow{grid-template-columns:176px minmax(0,1fr);column-gap:30px;row-gap:clamp(6px,1.2dvh,14px)}
+  #page-pricing .prprice{font-size:clamp(54px,8.6dvh,84px)}
+  #page-pricing .prtitle h3{font-size:clamp(32px,5dvh,54px)}
+  #page-pricing .prrow ul{font-size:clamp(14px,1.9dvh,16.5px);gap:5px 28px;line-height:1.45}
+  #page-pricing .prtag{top:clamp(14px,2.6dvh,26px)}
+  #page-how .howstep{grid-template-columns:176px minmax(0,1fr);column-gap:30px}
+  #page-how .hownum{font-size:clamp(52px,8.6dvh,84px)}
+  #page-how .howstep h3{font-size:clamp(30px,4.8dvh,50px);margin-bottom:7px}
+  #page-how .howstep p{font-size:clamp(14.5px,2dvh,17px);line-height:1.6}
+  #page-download .note,#page-pricing .note{flex:none;margin-top:clamp(10px,1.8dvh,20px);font-size:14.5px;line-height:1.55}
+  /* The footer joins the same screen: one compact line, links side by
+     side instead of tall columns. */
+  #page-download footer,#page-pricing footer,#page-how footer{flex:none;padding:clamp(10px,1.8dvh,18px) 5vw;gap:6px 34px;align-items:center}
+  #page-download footer .col,#page-pricing footer .col,#page-how footer .col{flex-direction:row;align-items:center;gap:16px;font-size:13.5px;flex-wrap:wrap}
+  #page-download footer b,#page-pricing footer b,#page-how footer b{margin-bottom:0}
+  #page-download footer a,#page-pricing footer a,#page-how footer a{min-height:28px}
+}
+/* Fixes from the Arabic/English review. The pin on Download, Pricing
+   and How it works keeps its side in both languages, like the language
+   and menu buttons: always on the right, never flipped to the start
+   side in RTL where it was clipped. The headline room beside it is
+   physical too, so Arabic text sits clear of the pin. The world map
+   is a little clearer so it never fades out mid-drift, and the empty
+   bands under the hero buttons and above Questions are trimmed, with
+   the wave lines recentered in what remains (their swing is about
+   21px each way, clear of the buttons above and the heading below). */
+.dlpin3d{inset-inline-end:auto;right:0;left:auto}
+.dlhead{padding-inline-end:0;padding-right:190px}
+.lgwrap .dlhead{padding-right:0}
+.world-map{opacity:.8}
+#features{padding-bottom:36px}
+#faq{padding-top:36px}
+@media(min-width:821px){
+  #page-download .dlhead,#page-pricing .dlhead,#page-how .dlhead{padding-inline-end:0;padding-right:170px}
+  .hero{padding-bottom:40px}
+  #wave{bottom:-54px}
+  #features{padding-top:30px}
+}
+@media(max-width:820px){
+  .dlhead{padding-right:0}
+  .dlhead h2{padding-inline-end:0;padding-right:88px}
+  .lgwrap .dlhead h2{padding-right:0}
+  [dir=rtl] #page-pricing .dlhead h2{font-size:11.2vw}
+  .world-map{opacity:.75}
+  #wave{bottom:-64px}
+  #features{padding-top:44px;padding-bottom:28px}
+  #faq{padding-top:28px}
+}
+
+/* Page titles are fully green — never white-and-green, never white.
+   The PINGLESS wordmark and the headings inside each page keep their
+   own colors. A filled lightning bolt sits before "speed". */
+.dlhead h2,#features>h2,#faq>h2{color:var(--green)}
+.speed-word{white-space:nowrap}
+.speed-word .bolt{width:.8em;height:.8em;fill:var(--green);vertical-align:-.08em;margin-inline-end:.1em}
+
+/* Heading fixes: "Built for one thing" is white with only "speed" and
+   its filled bolt green, the bolt on the right side of the word in both
+   languages. The how-to title carries PINGLESS exactly as on the home
+   page — wordmark type, PING green, LESS white. Pricing is just
+   "Pricing", with a rotating 3D dollar where the pin sat. Terms of
+   Service is one line on every screen, sized to fit its width. */
+#features>h2{color:#fff}
+.speed-word{color:var(--green)}
+.speed-word .bolt{margin-inline-end:0;margin-inline-start:.1em}
+[dir=rtl] .speed-word .bolt{margin-inline-start:0;margin-inline-end:.1em}
+/* The name stands bigger than the words before it, capped so it
+   always ends clear of the pin on narrow phones. */
+.title-wordmark{font-family:"PinglessWordmark",system-ui,sans-serif;letter-spacing:.02em;color:#fff;white-space:nowrap;font-size:min(1.24em,calc((90vw - 84px)/5.05))}
+/* In Arabic the name runs from the pin side toward the left edge,
+   so its cap keeps it inside the page margin there too. */
+[dir=rtl] .title-wordmark{font-size:min(1.24em,calc((90vw - 96px)/5.3))}
+.title-wordmark .g{color:var(--green)}
+.less-w{color:#fff}
+.dollar-fallback{height:auto!important;font-family:"PinglessWordmark",system-ui,sans-serif;color:var(--green);font-size:160px;line-height:1}
+#page-terms .dlhead h2{white-space:nowrap;font-size:min(clamp(50px,8.8vw,118px),calc((min(100vw,1240px) - 10vw)/8.7))}
+@media(min-width:821px){
+  #page-pricing .dlhead h2{font-size:clamp(40px,7dvh,78px)}
+  .dollar-fallback{font-size:15dvh}
+}
+@media(max-width:820px){
+  /* "How to use" on one line, PINGLESS under it, clear of the pin */
+  #page-how .dlhead h2{font-size:11vw}
+  /* DOWNLOAD in capitals on one line, PINGLESS under it, clear of the pin.
+     DOWNLOAD is 6.24em wide in the wordmark type, so the size is capped
+     to the room left of the pin (90vw of content, less the pin's 88px
+     and a small gap) — at a plain 10.6vw the word broke after DOWNLOA
+     on narrow phones. */
+  [dir=ltr] #page-download .dlhead h2{font-size:min(10.6vw,calc((90vw - 100px)/6.3))}
+  [dir=ltr] #page-download .dlhead h2>span{display:block}
+  /* The pin a little higher beside the headline */
+  #page-download .dlpin3d{top:-10px}
+  /* Short title, big dollar: the text under it starts below the $ */
+  #page-pricing .dlhead h2{font-size:14.5vw;margin-bottom:52px}
+  .dollar-fallback{font-size:84px}
+}
+
+/* DOWNLOAD and PINGLESS end on the same line: PINGLESS sits on its
+   own line under DOWNLOAD, enlarged by the exact width ratio of the
+   two words in the wordmark type (DOWNLOAD 6.243em, PINGLESS
+   4.931em), so both lines finish at the same right edge on every
+   screen. Arabic keeps its own headline untouched. */
+[dir=ltr] #page-download .dlhead h2>span{display:block;font-size:1.266em}
+
+/* How to use: a real app screenshot with every step, shown complete
+   — the whole phone screen, never cropped — in a phone-like frame.
+   On computer screens the shot takes the row's height, so the page
+   still fits one screen whole; on phones it sits under the step
+   text, centered at phone width. */
+.howstep{grid-template-columns:200px minmax(0,1fr) auto}
+.howshot{display:block;border-radius:18px;border:1px solid rgba(255,255,255,.16);object-fit:contain;background:#05080C}
+@media(min-width:821px){
+  #page-how .howstep{grid-template-columns:150px minmax(0,1fr) auto;column-gap:28px}
+  #page-how .howshot{height:calc((100dvh - 420px)/4);width:auto;align-self:center}
+}
+@media(max-width:820px){
+  .howstep{grid-template-columns:auto minmax(0,1fr)}
+  .howshot{grid-column:1/-1;width:min(76vw,330px);height:auto;margin:20px auto 0}
+}
+
+/* Sticky download button on the home page: rises in once the hero
+   buttons have scrolled away, and leaves again at the footer. Same
+   3D green as the hero buttons. */
+.stickydl{
+  position:fixed;left:50%;z-index:60;
+  bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,90px);opacity:0;pointer-events:none;visibility:hidden;
+  transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .3s,visibility 0s .35s;
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(180deg,#5cff52 0%,#22ff1e 45%,#13d80f 100%);
+  color:#04140a;font-weight:800;font-size:17px;
+  padding:16px 40px;border-radius:999px;white-space:nowrap;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.65),inset 0 -3px 6px rgba(0,0,0,.18),0 6px 0 #0a7d08,0 16px 30px rgba(0,0,0,.55);
+}
+.stickydl.show{transform:translate(-50%,0);opacity:1;pointer-events:auto;visibility:visible;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .3s}
+.stickydl:active{transform:translate(-50%,4px);box-shadow:inset 0 2px 0 rgba(255,255,255,.5),inset 0 -2px 5px rgba(0,0,0,.2),0 2px 0 #0a7d08,0 8px 16px rgba(0,0,0,.5)}
+.stickydl:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.stickydl{transition:none}}
+
+/* How to use, from the user's red line: HOW TO USE in capitals on one
+   line, PINGLESS under it sized to end just before that line ends
+   (HOW TO USE is 6.392em wide in the wordmark type; PINGLESS at
+   1.24em, letter-spacing included, is 6.31em), the pin raised a
+   little exactly as on the Download page, smaller screenshots, and
+   each step number raised to the top of its row, before the white
+   title instead of centered beside the text. */
+.howstep{align-items:start}
+.hownum{align-self:start}
+[dir=ltr] #page-how .title-wordmark{display:block}
+@media(min-width:821px){
+  #page-how .howshot{height:calc((100dvh - 420px)/4.9)}
+}
+@media(max-width:820px){
+  /* HOW TO USE capped to the room left of the pin, like DOWNLOAD */
+  [dir=ltr] #page-how .dlhead h2{font-size:min(11vw,calc((90vw - 100px)/6.45))}
+  /* The pin a little higher beside the headline, as on Download */
+  #page-how .dlpin3d{top:-10px}
+  .howshot{width:min(62vw,270px)}
+}
+
+/* Zoom-proofing: at 110%+ browser zoom the effective width shrinks and
+   the layout must shrink with it instead of sliding right and clipping.
+   The pin's canvas is sized in pixels by the renderer, and as a grid
+   item its old pixel width was the column's minimum width — zooming in
+   could never shrink the column, so the pin and the buttons under it
+   were pushed off the right edge. min-width:0 lets the column shrink,
+   max-width:100% caps the canvas to its box until the renderer resizes
+   it on the next frame, and the button grid columns may now shrink
+   below their content instead of forcing the grid wider than the page.
+   Headline sizes that were in vw (which counts the scrollbar) are now
+   in container units of the actual content column — the same rendered
+   size on phones, but they track the real available width at any zoom
+   or window size. Nothing moves at 100%. */
+html,body{overflow-x:hidden;overflow-x:clip}
+.hero>*{min-width:0}
+.logo3d{min-width:0}
+.logo3d canvas{max-width:100%}
+.logo-fallback{max-width:100%;object-fit:contain}
+.cta{width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cta .btn{min-width:0}
+.cta .btn img{flex:none}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.plans{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.stickydl{max-width:calc(100% - 32px)}
+.howshot{max-width:100%}
+.dlwrap{container-type:inline-size}
+.title-wordmark{font-size:min(1.24em,calc((100cqi - 84px)/5.05))}
+[dir=rtl] .title-wordmark{font-size:min(1.24em,calc((100cqi - 96px)/5.3))}
+#page-terms .dlhead h2{font-size:min(clamp(50px,8.8vw,118px),calc(100cqi/8.7))}
+@media(max-width:820px){
+  /* 20.2cqi: PINGLESS spans the copy column, as 18.2vw did on phones */
+  .hero h1{font-size:20.2cqi}
+  .dlhead h2{font-size:13.56cqi}
+  #page-pricing .dlhead h2{font-size:16.11cqi}
+  [dir=rtl] #page-pricing .dlhead h2{font-size:12.44cqi}
+  [dir=ltr] #page-download .dlhead h2{font-size:min(11.78cqi,calc((100cqi - 100px)/6.3))}
+  [dir=ltr] #page-how .dlhead h2{font-size:min(12.22cqi,calc((100cqi - 100px)/6.45))}
+  .howshot{width:min(68.9cqi,270px)}
+  .prprice{font-size:min(52px,15cqi)}
+  .prtitle h3{font-size:min(36px,10cqi)}
+}
