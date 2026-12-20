@@ -642,7 +642,6 @@ html,body{overflow-x:hidden;overflow-x:clip}
 
 /* No 2D flash before the 3D pin: fallback hidden, canvas fades in.
    If WebGL never starts, the flat pin appears after 3s. */
-.logo3d .logo-fallback{opacity:0;animation:fallbackIn .4s ease 3s forwards}
 .logo3d canvas{opacity:0;transition:opacity .35s ease}
 .logo3d.ready canvas{opacity:1}
 @keyframes fallbackIn{to{opacity:1}}

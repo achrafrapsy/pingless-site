@@ -138,8 +138,17 @@ requestAnimationFrame(draw)})();
       if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
     });
   }
+  var firstRoute=true;
   function route(){
     var h=(location.hash||"").replace("#","");
+    if(firstRoute&&(h==="features"||h==="faq")){
+      firstRoute=false;
+      history.replaceState(null,"",location.pathname+location.search);
+      show("home");markCurrent("");
+      window.scrollTo({top:0,left:0,behavior:"instant"});
+      return;
+    }
+    firstRoute=false;
     if(h==="features"||h==="faq"){
       show("home");
       markCurrent(h==="features"?"features":"");
