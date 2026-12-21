@@ -158,7 +158,7 @@ requestAnimationFrame(draw)})();
     }
     var name=pages.indexOf(h)>=0?h:"home";
     show(name);
-    markCurrent(name==="home"?"":name);
+    markCurrent(name);
     window.scrollTo({top:0,left:0,behavior:"instant"});
   }
   window.addEventListener("hashchange",route);
