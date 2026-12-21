@@ -645,3 +645,6 @@ html,body{overflow-x:hidden;overflow-x:clip}
 .logo3d canvas{opacity:0;transition:opacity .35s ease}
 .logo3d.ready canvas{opacity:1}
 @keyframes fallbackIn{to{opacity:1}}
+
+@media(min-width:1024px){#features .grid{grid-template-columns:repeat(3,1fr)}#how img{width:220px!important;height:auto!important}}
+.plan .save{margin-inline-start:8px}
