@@ -648,3 +648,4 @@ html,body{overflow-x:hidden;overflow-x:clip}
 
 @media(min-width:1024px){#features .grid{grid-template-columns:repeat(3,1fr)}#how img{width:220px!important;height:auto!important}}
 .plan .save{margin-inline-start:8px}
+@media(min-width:1024px){.howstep{grid-template-columns:200px minmax(0,1fr) 260px}.howshot{width:240px;height:auto;justify-self:end}}
